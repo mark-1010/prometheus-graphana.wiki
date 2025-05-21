@@ -28,3 +28,4 @@ To make prometheus available globally:
 sudo mv prometheus /usr/local/bin/
 sudo mv promtool /usr/local/bin/
 
+
